@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="container">
+        <div class="product-box">
+             <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="productimage"> 
+            <div class="product-details">
+                <h1>Nike SuperRep Go</h1>
+                <p class="price">$2,499</p>
+                <p class="dis">Preminum LEGO Bird Collection for kids and adults</p>
+                <button class="cart-btn" placeholder="button">add to cart</button>
+            </div>
+            </div>
+            
+            
+        
+        <div class="review-section">
+            <h2>Customer Reviews</h2>
+            <input type="hidden" id="reviewId">
+            <input type="text" id="name" placeholder="enter the name">
+            <textarea id="message" placeholder="enter the message"></textarea>
+            <button onclick="saveReview()">Submit Review</button>
+            <div id="review"></div>
+        </div>
+    </div>
+    <script src="script1.js"></script>
+</body>
+</html>
